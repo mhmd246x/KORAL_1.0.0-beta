@@ -1,0 +1,15 @@
+KORAL — FINAL TESLİM PAKETİ
+Geliştirici: Muhammed Koç
+Sürüm: 1.0.0-beta.4
+
+Tek dosyalık tüm dokümantasyon: KORAL_FINAL_TEK_DOSYA.md
+Türkçe başlangıç rehberi: README_TR.md
+Merkezi sunucu kurulumu: deploy/README_TR.md
+Lisans: LICENSE
+Kaynak kod: koral/
+Testler: tests/
+Python wheel: dist/koral_defense-1.0.0b4-py3-none-any.whl
+
+Doğrulama: 23 otomatik test geçti (izole KORAL_HOME ile).
+Not: Canlı PostgreSQL, Docker ve gerçek mTLS doğrulaması bu ortamda yapılmadı.
+Üretim sertifikasyonu iddiası yoktur.

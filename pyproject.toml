@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "koral-defense"
+version = "1.0.0b4"
+description = "Modular defensive security monitoring and forensic toolkit"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+dependencies = []
+
+[project.optional-dependencies]
+network = ["psutil>=5.9"]
+enterprise = ["fastapi>=0.110", "uvicorn[standard]>=0.27", "psycopg[binary]>=3.1", "httpx>=0.27"]
+test = ["pytest>=8", "httpx>=0.27", "fastapi>=0.110"]
+
+[project.scripts]
+koral = "koral.cli:main"
+koral-server = "koral.server.run:main"
+koral-agent = "koral.agent.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["koral*"]
